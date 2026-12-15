@@ -14,6 +14,9 @@
     <button id="addImageBtn">+ Slika</button>
     <button id="addQuoteBtn">+ Citat</button>
     <button id="saveBtn">Snimi</button>
+    <button id="pngBtn">Preuzmi PNG</button>
+<button id="pdfBtn">Preuzmi PDF</button>
+<button id="emailBtn">Pošalji e-mailom</button>
     <button id="clearBtn">Očisti ploču</button>
   </div>
 
@@ -22,7 +25,23 @@
   <footer>
     <p>Web programiranje 2025 © Internacionalna poslovno-informaciona akademija Tuzla</p>
   </footer>
+  <div id="emailModal" class="modal">
+  <div class="modal-content">
+    <h2>Pošalji Vision Board e-mailom</h2>
 
-  <script src="javascript.js"></script>
+    <label for="emailInput">E-mail adresa:</label>
+    <input type="email" id="emailInput" placeholder="Unesite e-mail adresu">
+
+    <div class="modal-buttons">
+      <button id="sendEmailBtn">Pošalji</button>
+      <button id="cancelEmailBtn">Otkaži</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+<script src="images.js"></script>
+<script src="javascript.js"></script>
 </body>
 </html>
