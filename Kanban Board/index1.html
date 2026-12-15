@@ -1,64 +1,87 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kanban ploča</title>
-    <link rel="stylesheet" href="style1.css">
-</head>
-<body>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Kanban ploča</title>
+		<link rel="stylesheet" href="style1.css" />
+	</head>
+	<body>
+		<h1>Kanban ploča</h1>
 
-    <h1>Kanban ploča</h1>
+		<div class="buttons">
+			<button id="addTaskBtn">Dodaj zadatak</button>
+			<button id="pngBtn">Preuzmi PNG</button>
+			<button id="pdfBtn">Preuzmi PDF</button>
+			<button id="emailBtn">Pošalji e-mailom</button>
+			<button id="clearBoardBtn">Očisti ploču</button>
+		</div>
 
-    <div class="buttons">
-        <button id="addTaskBtn">Dodaj zadatak</button>
-        <button id="saveBoardBtn">Snimi</button>
-        <button id="clearBoardBtn">Očisti ploču</button>
-    </div>
+		<div id="taskModal" class="modal">
+			<div class="modal-content">
+				<h3>Dodaj zadatak</h3>
+				<input type="text" id="taskInput" placeholder="Vaš zadatak..." />
+				<div class="modal-buttons">
+					<button id="modalAdd">Dodaj</button>
+					<button id="modalCancel">Poništi</button>
+				</div>
+			</div>
+		</div>
 
-    <div id="taskModal" class="modal">
-        <div class="modal-content">
-            <h3>Dodaj zadatak</h3>
-            <input type="text" id="taskInput" placeholder="Vaš zadatak..." />
-            <div class="modal-buttons">
-                <button id="modalAdd">Dodaj</button>
-                <button id="modalCancel">Poništi</button>
-            </div>
-        </div>
-    </div>
+		<div id="clearModal" class="modal">
+			<div class="modal-content">
+				<h3>Očisti cijelu ploču?</h3>
+				<p>Ova se radnja ne može poništiti.</p>
+				<div class="modal-buttons">
+					<button id="clearYes" style="background: #e74c3c">Očisti</button>
+					<button id="clearNo">Poništi</button>
+				</div>
+			</div>
+		</div>
+		<div id="emailModal" class="modal">
+			<div class="modal-content">
+				<h3>Pošalji Kanban ploču e-mailom</h3>
 
-    <div id="clearModal" class="modal">
-        <div class="modal-content">
-            <h3>Očisti cijelu ploču?</h3>
-            <p>Ova se radnja ne može poništiti.</p>
-            <div class="modal-buttons">
-                <button id="clearYes" style="background:#e74c3c;">Očisti</button>
-                <button id="clearNo">Poništi</button>
-            </div>
-        </div>
-    </div>
+				<label for="emailInput">E-mail adresa:</label>
 
-    <div class="board">
-        <div class="column" data-status="todo">
-            <h2>To Do</h2>
-            <div class="taskList"></div>
-        </div>
+				<input
+					type="email"
+					id="emailInput"
+					placeholder="Unesite e-mail adresu"
+				/>
 
-        <div class="column" data-status="progress">
-            <h2>In Progress</h2>
-            <div class="taskList"></div>
-        </div>
+				<div class="modal-buttons">
+					<button id="sendEmailBtn">Pošalji</button>
+					<button id="cancelEmailBtn">Otkaži</button>
+				</div>
+			</div>
+		</div>
 
-        <div class="column" data-status="done">
-            <h2>Done</h2>
-            <div class="taskList"></div>
-        </div>
-    </div>
+		<div class="board">
+			<div class="column" data-status="todo">
+				<h2>To Do</h2>
+				<div class="taskList"></div>
+			</div>
 
-    <footer>
-        <p>Web programiranje 2025 © Internacionalna poslovno-informaciona akademija Tuzla</p>
-    </footer>
+			<div class="column" data-status="progress">
+				<h2>In Progress</h2>
+				<div class="taskList"></div>
+			</div>
 
-    <script src="javascript1.js"></script>
-</body>
+			<div class="column" data-status="done">
+				<h2>Done</h2>
+				<div class="taskList"></div>
+			</div>
+		</div>
+
+		<footer>
+			<p>
+				Web programiranje 2025 © Internacionalna poslovno-informaciona akademija
+				Tuzla
+			</p>
+		</footer>
+		<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+		<script src="javascript1.js"></script>
+	</body>
 </html>

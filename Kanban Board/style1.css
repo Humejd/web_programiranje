@@ -128,3 +128,10 @@ button {
 #clearModal .modal-buttons button:first-child:hover {
     background: #c0392b;
 }
+#cancelEmailBtn {
+    background: #777;
+}
+
+#cancelEmailBtn:hover {
+    background: #555;
+}
