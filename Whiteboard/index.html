@@ -1,32 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" />
 
-  <title>Interaktivni Whiteboard</title>
-</head>
-<body>
-  <h1>🖊️ Interaktivni Whiteboard</h1>
+		<title>Interaktivni Whiteboard</title>
+	</head>
+	<body>
+		<h1>🖊️ Interaktivni Whiteboard</h1>
 
-  <div class="toolbar">
-    <label for="colorPicker">Boja:</label>
-    <input type="color" id="colorPicker" value="#000000">
+		<div class="toolbar">
+			<label for="colorPicker">Boja:</label>
+			<input type="color" id="colorPicker" value="#000000" />
 
-    <label for="brushSize">Četka:</label>
-    <input type="range" id="brushSize" min="1" max="20" value="3">
+			<label for="brushSize">Četka:</label>
+			<input type="range" id="brushSize" min="1" max="20" value="3" />
 
-    <button id="eraserBtn">Briši</button>
-    <button id="clearBtn">Čista ploča</button>
-    <button id="saveBtn">Snimi</button>
-  </div>
+			<button id="eraserBtn">Briši</button>
+			<button id="clearBtn">Čista ploča</button>
 
-  <canvas id="board" width="900" height="500"></canvas>
+			<button id="saveBtn">Snimi kao PNG</button>
+			<button id="pdfBtn">Snimi kao PDF</button>
+			<button id="emailBtn">Pošalji mailom</button>
+		</div>
 
-  <footer>
-    Web programiranje 2025 © Internacionalna poslovno-informaciona akademija Tuzla
-  </footer>
-  <script src="javascript.js"></script>
-</body>
+		<canvas id="board" width="900" height="500"></canvas>
+
+		<div id="emailModal" class="modal">
+			<div class="modal-content">
+				<h3>Pošalji mailom</h3>
+				<input
+					type="email"
+					id="emailInput"
+					placeholder="Unesite e-mail adresu"
+					required
+				/>
+				<div class="modal-buttons">
+					<button id="emailSend">Pošalji</button>
+					<button id="emailCancel">Poništi</button>
+				</div>
+			</div>
+		</div>
+
+		<footer>
+			Web programiranje 2025 © Internacionalna poslovno-informaciona akademija
+			Tuzla
+		</footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js"></script>
+		<script src="javascript.js"></script>
+	</body>
 </html>
