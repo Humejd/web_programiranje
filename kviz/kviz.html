@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studentski kviz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <span class="category">STUDENT FUN ZONE</span>
+            <h1>Studentski kviz</h1>
+            <p>
+                Testiraj svoje znanje o HTML-u i osnovama weba.
+                Neka pitanja imaju više tačnih odgovora.
+            </p>
+        </header>
+
+        <div class="progress-card">
+
+            <div class="progress-info">
+                <span>Napredak</span>
+                <strong id="progressText">0 / 5</strong>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+        </div>
+
+        <form id="quizForm">
+
+            <div id="questions"></div>
+
+            <div class="buttons">
+                <button type="submit" id="checkBtn">
+                    Provjeri odgovore
+                </button>
+
+                <button type="button" id="resetBtn">
+                    Ponovi kviz
+                </button>
+            </div>
+
+        </form>
+
+        <div id="result" aria-live="polite" hidden>
+            <h2>Tvoj rezultat</h2>
+            <strong id="score"></strong>
+            <p id="scoreMessage"></p>
+        </div>
+
+    </div>
+
+    <script src="javascript.js"></script>
+
+</body>
+</html>
