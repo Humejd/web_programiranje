@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studentski Bingo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <span class="category">STUDENT FUN ZONE</span>
+            <h1>Studentski Bingo</h1>
+            <p>Upoznaj kolege i sakupi pet potpisa zaredom!</p>
+        </header>
+
+        <div class="toolbar">
+            <div class="counter">
+                Popunjena polja: <strong id="counter">0 / 24</strong>
+            </div>
+
+            <div class="buttons">
+                <button id="pdfBtn">Preuzmi PDF</button>
+                <button id="resetBtn">Nova igra</button>
+            </div>
+        </div>
+
+        <div id="contentToConvert">
+
+            <h2>BINGO</h2>
+
+            <div id="bingoBoard"></div>
+
+            <p class="rules">
+                Sakupi pet potpisa zaredom, horizontalno,
+                vertikalno ili dijagonalno.
+            </p>
+
+            <p class="rules">
+                Svaka osoba može upisati svoje inicijale
+                najviše dva puta.
+            </p>
+
+        </div>
+
+        <p id="result" aria-live="polite"></p>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="javascript.js"></script>
+
+</body>
+</html>
